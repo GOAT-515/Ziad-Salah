@@ -1,41 +1,70 @@
 
-<h2>🧭 AI Learning Roadmap</h2>
+<h2 align="center">🧠 AI Engineer Roadmap</h2>
+
+<div align="center">
+  <code>$ cat /etc/ai-roadmap.conf</code>
+</div>
 
 <details>
-  <summary><b>$ cat /etc/ai-roadmap.conf</b></summary>
+  <summary><b>🚀 Execute AI Learning Roadmap</b></summary>
 
   <br>
 
-  <pre>
-[FOUNDATIONS]
-  Programming: Python, C++
-  Data Analysis: NumPy, Pandas, Matplotlib
-  Databases: SQL
-  Status: Building Strong Foundations
+  <details>
+    <summary><b>01. Programming & Foundations</b></summary>
+    <blockquote>
+      <p><b>Languages:</b> Python, C++</p>
+      <p><b>Data Analysis:</b> NumPy, Pandas, Matplotlib</p>
+      <p><b>Database:</b> SQL</p>
+      <p><b>Status:</b> Building Strong Foundations</p>
+    </blockquote>
+  </details>
 
-[MACHINE_LEARNING]
-  Concepts: Supervised Learning, Unsupervised Learning
-  Tools: Scikit-learn
-  Status: Learning & Practicing
+  <details>
+    <summary><b>02. Machine Learning</b></summary>
+    <blockquote>
+      <p><b>Concepts:</b> Supervised Learning, Unsupervised Learning</p>
+      <p><b>Tools:</b> Scikit-learn</p>
+      <p><b>Focus:</b> Understanding Algorithms & Model Evaluation</p>
+      <p><b>Status:</b> Learning & Practicing</p>
+    </blockquote>
+  </details>
 
-[DEEP_LEARNING]
-  Topics: Neural Networks, Deep Learning Fundamentals
-  Status: Exploring
+  <details>
+    <summary><b>03. Deep Learning</b></summary>
+    <blockquote>
+      <p><b>Topics:</b> Neural Networks, Deep Learning Fundamentals</p>
+      <p><b>Focus:</b> Building and Training Neural Networks</p>
+      <p><b>Status:</b> Exploring</p>
+    </blockquote>
+  </details>
 
-[AI_SPECIALIZATIONS]
-  Fields: NLP, Computer Vision, Generative AI
-  Advanced: LLMs, RAG, AI Agents
-  Status: Currently Exploring
+  <details>
+    <summary><b>04. AI Specializations</b></summary>
+    <blockquote>
+      <p><b>Fields:</b> Natural Language Processing (NLP), Computer Vision</p>
+      <p><b>Exploring:</b> Generative AI, Large Language Models (LLMs), AI Agents</p>
+      <p><b>Advanced Topics:</b> RAG Systems</p>
+      <p><b>Status:</b> Currently Exploring</p>
+    </blockquote>
+  </details>
 
-[AI_ENGINEERING]
-  Goals: Model Development, Deployment, Real-World Applications
-  Future Tools: PyTorch, FastAPI, Docker, MLOps
-  Status: Future Learning Goals
+  <details>
+    <summary><b>05. AI Engineering & Deployment</b></summary>
+    <blockquote>
+      <p><b>Future Tools:</b> PyTorch, FastAPI, Docker</p>
+      <p><b>Focus:</b> Model Deployment, APIs, MLOps</p>
+      <p><b>Goal:</b> Building Real-World AI Applications</p>
+      <p><b>Status:</b> Future Learning Goals</p>
+    </blockquote>
+  </details>
 
-[MISSION]
-  Objective: Become an AI Engineer
-  Approach: Learn, Build, Experiment, Improve
-  Mindset: Consistency Over Perfection
-  </pre>
+  <br>
+
+  <div align="center">
+    <code>Learn → Build → Experiment → Improve</code>
+    <br><br>
+    <b>MISSION: Become an AI Engineer.</b>
+  </div>
 
 </details>
