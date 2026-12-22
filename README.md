@@ -1,35 +1,41 @@
-## 🧭 AI Learning Roadmap
 
-```bash
-$ cat /etc/ai-roadmap.conf
+<h2>🧭 AI Learning Roadmap</h2>
 
+<details>
+  <summary><b>$ cat /etc/ai-roadmap.conf</b></summary>
+
+  <br>
+
+  <pre>
 [FOUNDATIONS]
-  programming = Python, C++
-  data_analysis = NumPy, Pandas, Matplotlib
-  databases = SQL
-  status = Building Strong Foundations
+  Programming: Python, C++
+  Data Analysis: NumPy, Pandas, Matplotlib
+  Databases: SQL
+  Status: Building Strong Foundations
 
 [MACHINE_LEARNING]
-  concepts = Supervised Learning, Unsupervised Learning
-  tools = Scikit-learn
-  status = Learning & Practicing
+  Concepts: Supervised Learning, Unsupervised Learning
+  Tools: Scikit-learn
+  Status: Learning & Practicing
 
 [DEEP_LEARNING]
-  topics = Neural Networks, Deep Learning Fundamentals
-  status = Exploring
+  Topics: Neural Networks, Deep Learning Fundamentals
+  Status: Exploring
 
 [AI_SPECIALIZATIONS]
-  fields = NLP, Computer Vision, Generative AI
-  advanced = LLMs, RAG, AI Agents
-  status = Currently Exploring
+  Fields: NLP, Computer Vision, Generative AI
+  Advanced: LLMs, RAG, AI Agents
+  Status: Currently Exploring
 
 [AI_ENGINEERING]
-  goals = Model Development, Deployment, Real-World Applications
-  future_tools = PyTorch, FastAPI, Docker, MLOps
-  status = Future Learning Goals
+  Goals: Model Development, Deployment, Real-World Applications
+  Future Tools: PyTorch, FastAPI, Docker, MLOps
+  Status: Future Learning Goals
 
 [MISSION]
-  objective = Become an AI Engineer
-  approach = Learn, Build, Experiment, Improve
-  mindset = Consistency Over Perfection
-```
+  Objective: Become an AI Engineer
+  Approach: Learn, Build, Experiment, Improve
+  Mindset: Consistency Over Perfection
+  </pre>
+
+</details>
